@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <title>Xuewei Wu</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=honors-columns">
+  <link rel="stylesheet" href="assets/style.css?v=research-pillars">
   <script src="assets/main.js?v=20261108-full-date" defer></script>
 </head>
 <body>
@@ -21,6 +21,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
       <nav id="navigation" aria-label="Main navigation">
         <a class="active" href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
         <a href="#honors-funding">Honors</a>
@@ -50,6 +51,39 @@
         </div>
       </section>
 
+      <section id="research" aria-labelledby="research-title">
+        <div class="section-heading"><h2 id="research-title">Research</h2></div>
+        <div class="research-grid">
+          <article class="research-card" data-reveal>
+            <span class="research-index" aria-hidden="true">01</span>
+            <h3>Imaging Biomarkers</h3>
+            <p>Developing biologically interpretable radiology models for non-invasive cancer diagnosis, grading, prognosis, and treatment stratification.</p>
+            <div class="research-refs">
+              <a href="#pub-glioma"><em>npj Precis. Oncol.</em> 2024</a>
+              <a href="#pub-osteosarcoma"><em>BMC Med.</em> 2025</a>
+            </div>
+          </article>
+          <article class="research-card" data-reveal>
+            <span class="research-index" aria-hidden="true">02</span>
+            <h3>Multimodal Models</h3>
+            <p>Connecting radiology, pathology, and molecular data to uncover tumor microenvironment biology and predict therapy response.</p>
+            <div class="research-refs">
+              <a href="#pub-npc"><em>Research</em> 2025</a>
+              <a href="#pub-osteosarcoma"><em>BMC Med.</em> 2025</a>
+            </div>
+          </article>
+          <article class="research-card" data-reveal>
+            <span class="research-index" aria-hidden="true">03</span>
+            <h3>Clinical AI Agents</h3>
+            <p>Building reliable, locally deployable, and case-grounded AI agents to support real-world oncology decision-making.</p>
+            <div class="research-refs">
+              <a href="#pub-agents"><em>Nat. Med.</em> 2026</a>
+              <a href="#pub-hemaguide"><em>Nat. Med.</em> 2026</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <section id="news" aria-labelledby="news-title">
         <div class="section-heading"><h2 id="news-title">News</h2></div>
         <div class="news-list" role="region" aria-label="News updates, scroll for older entries" tabindex="0">
@@ -66,7 +100,7 @@
       <section id="publications" aria-labelledby="publications-title">
         <div class="section-heading"><h2 id="publications-title">Featured Publications</h2></div>
         <div class="publication-grid">
-        <article data-published="2026-09-15" class="publication publication-additional">
+        <article id="pub-agents" data-published="2026-09-15" class="publication publication-additional">
           <button class="paper-preview" type="button" aria-label="Preview first page: On-premise medical AI agents for reliable clinical decision-making" aria-expanded="false" aria-controls="paper-magnifier">
             <img src="assets/publications/on-premise-agents-first-page.webp" alt="Original PDF first page of On-premise medical AI agents for reliable clinical decision-making" width="753" height="1000" loading="lazy" decoding="async">
           </button>
@@ -78,7 +112,7 @@
             <div class="paper-links"><a href="https://doi.org/10.1038/s41591-026-04609-x">Article <span aria-hidden="true">↗</span></a><a href="https://www.nature.com/articles/s41591-026-04609-x.pdf">PDF <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-        <article data-published="2026-06-30" class="publication publication-additional">
+        <article id="pub-hemaguide" data-published="2026-06-30" class="publication publication-additional">
           <button class="paper-preview" type="button" aria-label="Preview first page: Clinical decision support in hematological malignancies using a case-grounded AI agent" aria-expanded="false" aria-controls="paper-magnifier">
             <img src="assets/publications/hemaguide-first-page.webp" alt="Original PDF first page of Clinical decision support in hematological malignancies using a case-grounded AI agent" width="753" height="1000" loading="lazy" decoding="async">
           </button>
@@ -90,7 +124,7 @@
             <div class="paper-links"><a href="https://doi.org/10.1038/s41591-026-04494-4">Article <span aria-hidden="true">↗</span></a><a href="assets/publications/hemaguide.pdf">PDF<span class="sr-only"> (unmodified publisher version)</span></a></div>
           </div>
         </article>
-        <article data-published="2025-10-29" class="publication publication-featured">
+        <article id="pub-osteosarcoma" data-published="2025-10-29" class="publication publication-featured">
           <button class="paper-preview" type="button" aria-label="Preview first page: Pathology-interpretable radiomic model for predicting clinical outcome in patients with osteosarcoma: a retrospective, multicenter study" aria-expanded="false" aria-controls="paper-magnifier">
             <img src="assets/publications/osteosarcoma-first-page.webp" alt="Original PDF first page of Pathology-interpretable radiomic model for predicting clinical outcome in patients with osteosarcoma: a retrospective, multicenter study" width="753" height="1000" loading="lazy" decoding="async">
           </button>
@@ -102,7 +136,7 @@
             <div class="paper-links"><a href="https://doi.org/10.1186/s12916-025-04424-0">Article <span aria-hidden="true">↗</span></a><a href="assets/publications/osteosarcoma.pdf">PDF<span class="sr-only"> (unmodified publisher version)</span></a></div>
           </div>
         </article>
-        <article data-published="2025-06-24" class="publication publication-featured">
+        <article id="pub-npc" data-published="2025-06-24" class="publication publication-featured">
           <button class="paper-preview" type="button" aria-label="Preview first page: Radiomic Model Associated with Tumor Microenvironment Predicts Immunotherapy Response and Prognosis in Patients with Locoregionally Advanced Nasopharyngeal Carcinoma" aria-expanded="false" aria-controls="paper-magnifier">
             <img src="assets/publications/nasopharyngeal-first-page.webp" alt="Original PDF first page of Radiomic Model Associated with Tumor Microenvironment Predicts Immunotherapy Response and Prognosis in Patients with Locoregionally Advanced Nasopharyngeal Carcinoma" width="750" height="1000" loading="lazy" decoding="async">
           </button>
@@ -114,7 +148,7 @@
             <div class="paper-links"><a href="https://doi.org/10.34133/research.0749">Article <span aria-hidden="true">↗</span></a><a href="assets/publications/nasopharyngeal.pdf">PDF<span class="sr-only"> (unmodified publisher version)</span></a></div>
           </div>
         </article>
-        <article data-published="2024-08-16" class="publication publication-featured">
+        <article id="pub-glioma" data-published="2024-08-16" class="publication publication-featured">
           <button class="paper-preview" type="button" aria-label="Preview first page: Biologically interpretable multi-task deep learning pipeline predicts molecular alterations, grade, and prognosis in glioma patients" aria-expanded="false" aria-controls="paper-magnifier">
             <img src="assets/publications/glioma-first-page.webp" alt="Original PDF first page of Biologically interpretable multi-task deep learning pipeline predicts molecular alterations, grade, and prognosis in glioma patients" width="753" height="1000" loading="lazy" decoding="async">
           </button>
@@ -176,7 +210,7 @@
         </div>
       </section>
 
-      <footer><p>© <span id="year">2026</span> Xuewei Wu · Last updated <time id="last-updated" datetime="2026-12-03">Dec 3, 2026</time></p><a href="#about">Back to top <span aria-hidden="true">↑</span></a></footer>
+      <footer><p>© <span id="year">2026</span> Xuewei Wu · Last updated <time id="last-updated" datetime="2026-12-04">Dec 4, 2026</time></p><a href="#about">Back to top <span aria-hidden="true">↑</span></a></footer>
     </main>
   </div>
   <div id="paper-magnifier" class="paper-magnifier" hidden aria-hidden="true"><img alt=""></div>
