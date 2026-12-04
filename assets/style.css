@@ -220,14 +220,12 @@ main{min-width:0}.eyebrow{color:var(--accent);font-size:10px;font-weight:650;let
 @media(max-width:620px){.honors-grid{grid-template-columns:minmax(0,1fr);gap:22px}}
 
 /* Three-column research focus cards. */
+.research-intro{margin-bottom:20px}
 .research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
 .research-card{min-width:0;padding:22px 20px 18px;background:var(--surface);border:1px solid var(--border);border-radius:2px;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.3,1),border-color .3s ease,box-shadow .3s ease}
 .research-index{font:500 var(--type-label)/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.12em;color:var(--accent);font-variant-numeric:tabular-nums}
 .research-card h3{font-family:var(--display-font);font-size:var(--type-lead);font-weight:400;line-height:1.35;letter-spacing:-.2px;margin:10px 0 10px;color:var(--heading)}
-.research-card p{font-size:var(--type-small);line-height:1.68;color:var(--muted);margin:0 0 16px}
-.research-refs{margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:6px 12px;font-size:var(--type-meta);color:var(--muted)}
-.research-refs a{color:var(--accent);text-decoration:none;font-weight:500}
-.research-refs a:hover,.research-refs a:focus-visible{color:var(--heading);text-decoration:underline}
+.research-card p{font-size:var(--type-small);line-height:1.68;color:var(--muted);margin:0}
 @media(hover:hover){.research-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--border));box-shadow:0 10px 24px -18px rgba(20,40,30,.45)}}
 @media(max-width:860px){.research-grid{grid-template-columns:minmax(0,1fr);gap:14px}.research-card{padding:18px 18px 16px}}
 @media(prefers-reduced-motion:reduce){.research-card{transition:none}}
